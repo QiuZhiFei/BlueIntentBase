@@ -2,8 +2,8 @@
 //  ViewController.swift
 //  BlueIntentBase
 //
-//  Created by qiuzhifei on 06/17/2021.
-//  Copyright (c) 2021 qiuzhifei. All rights reserved.
+//  Created by project contributors on 06/17/2021.
+//  Copyright (c) 2021 example-user. All rights reserved.
 //
 
 import UIKit

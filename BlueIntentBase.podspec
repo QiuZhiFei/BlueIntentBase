@@ -22,12 +22,10 @@ Pod::Spec.new do |s|
   - 参照 kotlin，提供作用域函数 (let, var)，优雅的解包
                        DESC
 
-  s.homepage         = 'https://github.com/qiuzhifei/BlueIntentBase'
+  s.homepage         = 'https://github.com/QiuZhiFei/BlueIntentBase'
   # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
-  s.author           = { 'qiuzhifei' => 'qiuzhifei521@gmail.com' }
-  s.source           = { :git => 'https://github.com/qiuzhifei/BlueIntentBase.git', :tag => s.version.to_s }
-  # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
+  s.source           = { :git => 'https://github.com/QiuZhiFei/BlueIntentBase.git', :tag => s.version.to_s }
 
   s.ios.deployment_target = '9.0'
 
