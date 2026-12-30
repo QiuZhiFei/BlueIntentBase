@@ -2,7 +2,7 @@
 //  BlueIntentCompatible.swift
 //  BlueIntent
 //
-//  Created by project contributors on 2020/10/8.
+//  Created by zhifei qiu on 2020/10/8.
 //  Copyright © 2020 CocoaPods. All rights reserved.
 //
 

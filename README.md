@@ -1,7 +1,8 @@
 # BlueIntentBase
 
+[![CI Status](https://travis-ci.com/QiuZhiFei/BlueIntentBase.svg?branch=master)](https://travis-ci.com/qiuzhifei/BlueIntentBase)
 [![Version](https://img.shields.io/cocoapods/v/BlueIntentBase.svg?style=flat)](https://cocoapods.org/pods/BlueIntentBase)
-[![License](https://img.shields.io/cocoapods/l/BlueIntentBase)](https://github.com/QiuZhiFei/BlueIntentBase/blob/master/LICENSE)
+[![License](https://img.shields.io/cocoapods/l/BlueIntentBase)](https://github.com/qiuzhifei/BlueIntentBase/blob/master/LICENSE)
 [![Platform](https://img.shields.io/cocoapods/p/BlueIntentBase.svg?style=flat)](https://cocoapods.org/pods/BlueIntentBase)
 
 Use `BlueIntentExtension` proxy as customization point for constrained protocol extensions.
@@ -61,7 +62,8 @@ make
 
 ## Author
 
-Project contributors
+qiuzhifei, qiuzhifei521@gmail.com
+
 ## License
 
 BlueIntentBase is available under the MIT license. See the LICENSE file for more info.
